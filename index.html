@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="es-MX" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lucy Argüello | Asesora patrimonial en León, Gto. · Casas en Tracia Residencial</title>
+<meta name="description" content="Asesora patrimonial en León, Gto. Conoce las casas de Tracia Residencial con recorridos virtuales 360° y agenda tu visita con Lucy Argüello por WhatsApp.">
+<meta name="theme-color" content="#1F2327">
+<link rel="canonical" href="https://traciaresidencialleon.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="Lucy Argüello · Asesora patrimonial">
+<meta property="og:title" content="Lucy Argüello | Asesora patrimonial en León, Gto. · Casas en Tracia Residencial">
+<meta property="og:description" content="Recorre en 360° los modelos Maritsa, Stella, Libia y Bari de Tracia Residencial y agenda tu visita por WhatsApp.">
+<meta property="og:url" content="https://traciaresidencialleon.com/">
+<meta property="og:image" content="assets/img/006-foto.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Lucy Argüello | Asesora patrimonial en León, Gto. · Casas en Tracia Residencial">
+<meta name="twitter:description" content="Tu patrimonio, a escala real. Recorridos 360° de las casas de Tracia Residencial.">
+<meta name="twitter:image" content="assets/img/006-foto.jpg">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231F2327'/%3E%3Cpath d='M6 17 16 8l10 9M10 15v9h12v-9' fill='none' stroke='%23F2A515' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=IBM+Plex+Mono:wght@400;500;700&family=Manrope:wght@400..800&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.className=document.documentElement.className.replace('no-js','js');</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["LocalBusiness", "RealEstateAgent"],
+  "name": "Lucy Argüello · Asesora patrimonial",
+  "description": "Asesora patrimonial en León, Guanajuato. Acompaña la compra de casas en Tracia Residencial con recorridos virtuales 360° de los modelos Maritsa, Stella, Libia y Bari.",
+  "url": "https://traciaresidencialleon.com/",
+  "image": "assets/img/006-foto.jpg",
+  "telephone": "+524771211951",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Valadez S/N",
+    "addressLocality": "León",
+    "addressRegion": "Guanajuato",
+    "postalCode": "37547",
+    "addressCountry": "MX"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 21.07377257, "longitude": -101.58944841 },
+  "areaServed": "León, Guanajuato"
+}
+</script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js"></script>
+<script defer src="script.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+
+<!-- ============ CARGADOR: el plano que se dibuja ============ -->
+<div id="loader" role="status" aria-live="polite">
+  <div class="loader__half loader__half--t"></div>
+  <div class="loader__half loader__half--b"></div>
+  <div class="loader__core">
+    <svg class="loader__svg" viewBox="0 0 150 150" width="150" height="150" aria-hidden="true">
+      <g fill="none" stroke="#F2A515" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path class="ld" pathLength="100" d="M75 92 20 112 75 132 130 112z"/>
+        <path class="ld" pathLength="100" d="M75 72 38 86 75 100 112 86z"/>
+        <path class="ld" pathLength="100" d="M38 86v-24l37-14 37 14v24"/>
+        <path class="ld" pathLength="100" d="M75 48v52M38 62l37 14 37-14"/>
+        <path class="ld" pathLength="100" d="M62 28 75 18l13 10M66 26v8h18v-8"/>
+      </g>
+    </svg>
+    <p class="loader__name">LUCY ARGÜELLO</p>
+    <p class="loader__count"><span id="loaderCount">000</span></p>
+    <div class="loader__bar"><i></i></div>
+    <p class="loader__txt">Preparando tu recorrido…</p>
+  </div>
+</div>
+
+<div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+
+<!-- ============ ENCABEZADO ============ -->
+<header class="hdr" id="hdr">
+  <div class="hdr__in">
+    <a class="brand" href="#inicio" aria-label="Lucy Argüello, asesora patrimonial. Ir al inicio">
+      <svg viewBox="0 0 32 32" width="34" height="34" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1F2327"/><path d="M6 17 16 8l10 9M10 15v9h12v-9" fill="none" stroke="#F2A515" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="brand__t"><b>Lucy Argüello</b><small>ASESORA PATRIMONIAL</small></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#tracia">Tracia</a>
+      <a href="#plano">Plano</a>
+      <a href="#modelos">Modelos</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#ubicacion">Ubicación</a>
+      <a href="#lucy">Lucy</a>
+    </nav>
+    <a class="btn btn--amber btn--sm hdr__cta" data-wa data-wa-msg="Hola Lucy, vi tu página y quiero agendar una cita para conocer Tracia Residencial." href="#contacto">Quiero mi cita</a>
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav aria-label="Menú móvil">
+    <a href="#tracia" style="--i:0">Tracia</a>
+    <a href="#plano" style="--i:1">Plano</a>
+    <a href="#modelos" style="--i:2">Modelos</a>
+    <a href="#proceso" style="--i:3">Proceso</a>
+    <a href="#ubicacion" style="--i:4">Ubicación</a>
+    <a href="#lucy" style="--i:5">Lucy</a>
+  </nav>
+  <a class="btn btn--amber menu__cta" data-wa data-wa-msg="Hola Lucy, vi tu página y quiero agendar una cita para conocer Tracia Residencial." href="#contacto">Quiero mi cita</a>
+</div>
+
+<nav class="dots" id="dots" aria-label="Secciones de la página">
+  <a href="#inicio" data-t="Inicio" aria-label="Inicio"></a>
+  <a href="#manifiesto" data-t="Manifiesto" aria-label="Manifiesto"></a>
+  <a href="#tracia" data-t="Tracia" aria-label="Tracia desde arriba"></a>
+  <a href="#plano" data-t="Plano" aria-label="Plano maestro"></a>
+  <a href="#modelos" data-t="Modelos" aria-label="Modelos"></a>
+  <a href="#proceso" data-t="Proceso" aria-label="Proceso"></a>
+  <a href="#maqueta" data-t="Maqueta" aria-label="Maqueta en 3D"></a>
+  <a href="#ambiente" data-t="Tu estilo" aria-label="Tu estilo"></a>
+  <a href="#ubicacion" data-t="Ubicación" aria-label="Ubicación"></a>
+  <a href="#lucy" data-t="Lucy" aria-label="Lucy"></a>
+  <a href="#preguntas" data-t="Preguntas" aria-label="Preguntas frecuentes"></a>
+  <a href="#contacto" data-t="Contacto" aria-label="Contacto"></a>
+</nav>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="inicio" aria-labelledby="h1">
+  <div class="hero__media" data-parallax>
+    <img class="hero__img" src="assets/img/006-foto.jpg" width="1600" height="900" fetchpriority="high" decoding="async" alt="Maqueta de Tracia Residencial al atardecer, con la casa club y las manzanas del fraccionamiento (imagen ilustrativa)">
+  </div>
+  <div class="hero__veil"></div>
+  <div class="hero__glow"></div>
+  <div class="hero__grid"></div>
+  <div class="hero__scan"></div>
+  <canvas id="fx" aria-hidden="true"></canvas>
+
+  <svg class="iso" viewBox="0 0 600 380" aria-hidden="true" focusable="false">
+    <g class="iso__lots" fill="none" stroke="#F2A515" stroke-width="1.5" stroke-linejoin="round">
+      <path pathLength="100" d="M300 40l60 30-60 30-60-30z"/>
+      <path pathLength="100" d="M360 70l60 30-60 30-60-30z"/>
+      <path pathLength="100" d="M420 100l60 30-60 30-60-30z"/>
+      <path pathLength="100" d="M240 70l60 30-60 30-60-30z"/>
+      <path pathLength="100" d="M300 100l60 30-60 30-60-30z"/>
+      <path pathLength="100" d="M360 130l60 30-60 30-60-30z"/>
+      <path pathLength="100" d="M180 100l60 30-60 30-60-30z"/>
+      <path pathLength="100" d="M240 130l60 30-60 30-60-30z"/>
+      <path pathLength="100" d="M300 160l60 30-60 30-60-30z"/>
+    </g>
+    <g class="iso__house" fill="none" stroke="#FFD27A" stroke-width="1.6" stroke-linejoin="round">
+      <path pathLength="100" d="M300 112l36 18-36 18-36-18z"/>
+      <path pathLength="100" d="M264 130v-36M300 148v-36M336 130v-36"/>
+      <path pathLength="100" d="M300 76l36 18-36 18-36-18z"/>
+      <path pathLength="100" d="M278.4 94v-22M300 104.8v-22M321.6 94v-22"/>
+      <path pathLength="100" d="M300 61.2l21.6 10.8-21.6 10.8-21.6-10.8z"/>
+    </g>
+    <g class="iso__pin">
+      <circle class="pr pr1" cx="300" cy="61" r="6" fill="none" stroke="#F2A515"/>
+      <circle class="pr pr2" cx="300" cy="61" r="6" fill="none" stroke="#F2A515"/>
+      <circle class="pr pr3" cx="300" cy="61" r="6" fill="none" stroke="#F2A515"/>
+      <circle cx="300" cy="61" r="5" fill="#F2A515"/>
+      <path d="M300 56V30" stroke="#F2A515" stroke-width="1"/>
+      <text x="306" y="26" fill="#FFD27A" font-family="IBM Plex Mono, monospace" font-size="11" letter-spacing="1.5">TRACIA · LOTE TUYO</text>
+    </g>
+  </svg>
+
+  <div class="wrap hero__content">
+    <p class="chip"><i class="dot"></i> TRACIA RESIDENCIAL · LEÓN, GTO.</p>
+    <h1 id="h1" class="hero__h1 hd" data-split><span class="w"><span>Tu</span></span> <span class="w"><span>patrimonio,</span></span> <em class="shine"><span class="w"><span>a</span></span> <span class="w"><span>escala</span></span> <span class="w"><span>real.</span></span></em></h1>
+    <p class="lead hero__lead">Soy Lucy Argüello, asesora patrimonial. Te acompaño a elegir tu casa en Tracia Residencial y a recorrerla en 360° antes de dar el primer paso.</p>
+    <div class="hero__cta">
+      <a class="btn btn--amber btn--mag" data-wa data-wa-msg="Hola Lucy, quiero conocer mi casa en Tracia Residencial. ¿Me platicas los modelos?" href="#contacto">Quiero conocer mi casa <span class="arr" aria-hidden="true">→</span></a>
+      <a class="btn btn--ghost" href="#modelos">Recorrerla en 360°</a>
+    </div>
+    <ul class="hero__stats" aria-label="Datos de Tracia Residencial">
+      <li><b data-count="4" data-pad="2">04</b><span>modelos</span></li>
+      <li><b data-count="360" data-suf="°">360°</b><span>recorridos virtuales</span></li>
+      <li><b data-count="6" data-pad="2">06</b><span>espacios de casa club en maqueta</span></li>
+    </ul>
+  </div>
+
+  <aside class="live" id="live" aria-label="Modelos disponibles">
+    <div class="live__img"><img id="liveImg" src="assets/img/modelo-maritsa.jpg" width="1280" height="720" alt="Interior del modelo Maritsa" decoding="async"><img id="liveImg2" src="assets/img/modelo-stella.jpg" width="1280" height="720" alt="" aria-hidden="true" decoding="async"></div>
+    <div class="live__info">
+      <span class="mono">MODELO <b id="liveIdx">01</b>/04</span>
+      <strong id="liveName">Maritsa</strong>
+      <button class="live__btn" id="liveBtn" type="button" data-open-tour="0">Ver recorrido</button>
+    </div>
+    <svg class="live__ring" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17" fill="none" stroke="rgba(246,241,231,.2)" stroke-width="2.5"/><circle id="liveArc" cx="20" cy="20" r="17" fill="none" stroke="#F2A515" stroke-width="2.5" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100" transform="rotate(-90 20 20)"/></svg>
+  </aside>
+
+  <a class="scrollcue" href="#manifiesto" aria-label="Desliza hacia abajo"><span class="mouse"><i></i></span><span class="mono">Desliza</span></a>
+</section>
+
+<!-- Marquesina ámbar -->
+<div class="strip" aria-hidden="true">
+  <div class="strip__track" id="stripTrack">
+    <span>MARITSA · STELLA · LIBIA · BARI · CASA CLUB · ALBERCA · GIMNASIO · ÁREA DE JUEGOS · TERRAZA · RECORRIDOS 360° ·&nbsp;</span>
+    <span>MARITSA · STELLA · LIBIA · BARI · CASA CLUB · ALBERCA · GIMNASIO · ÁREA DE JUEGOS · TERRAZA · RECORRIDOS 360° ·&nbsp;</span>
+  </div>
+</div>
+
+<!-- ============ 01 MANIFIESTO ============ -->
+<section class="manifest" id="manifiesto" aria-labelledby="h-man">
+  <div class="manifest__pin">
+    <div class="wrap manifest__wrap">
+      <p class="label label--l rv">01 — MANIFIESTO</p>
+      <h2 id="h-man" class="manifest__txt" data-manifest>Un patrimonio no se compra en un día. Se construye con <span class="hl">decisiones claras</span>, un <span class="hl">lugar que crece contigo</span> y alguien que te explique cada paso, sin prisas y sin presiones.</h2>
+      <a class="ulink manifest__cta" data-wa data-wa-msg="Hola Lucy, quiero platicar contigo sobre mi patrimonio y las casas de Tracia Residencial." href="#contacto">Platiquemos de mi patrimonio →</a>
+    </div>
+    <svg class="seal" viewBox="0 0 140 140" width="140" height="140" aria-hidden="true">
+      <defs><path id="sealPath" d="M70 70m-52 0a52 52 0 1 1 104 0a52 52 0 1 1-104 0"/></defs>
+      <g class="seal__spin"><text font-family="IBM Plex Mono, monospace" font-size="9.4" letter-spacing="2.2" fill="#5B6168"><textPath href="#sealPath">ASESORÍA PATRIMONIAL · LEÓN, GTO. · TRACIA RESIDENCIAL ·</textPath></text></g>
+      <rect x="52" y="52" width="36" height="36" rx="9" fill="#1F2327"/>
+      <path d="M58 72 70 62l12 10M62 70v10h16V70" fill="none" stroke="#F2A515" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+</section>
+
+<!-- ============ TRACIA DESDE ARRIBA ============ -->
+<section class="sky" id="tracia" aria-labelledby="h-sky">
+  <div class="sky__stage">
+    <div class="sky__media" id="skyMedia">
+      <div class="sky__frame">
+        <img src="assets/img/007-foto.jpg" width="1600" height="1200" loading="lazy" decoding="async" alt="Vista aérea de la maqueta de Tracia Residencial: casa club, terraza y área de juegos infantiles">
+        <span class="tag tag--1"><i></i><b>Terraza techada</b></span>
+        <span class="tag tag--2"><i></i><b>Área de juegos</b></span>
+        <span class="tag tag--3"><i></i><b>Alberca</b></span>
+      </div>
+    </div>
+    <h2 id="h-sky" class="sky__title">Así se ve tu próximo <em class="shine">domicilio.</em></h2>
+    <p class="sky__foot mono">Imagen de maqueta, con fines ilustrativos</p>
+  </div>
+</section>
+<section class="stats" aria-label="Tracia Residencial en cifras de la maqueta">
+  <div class="wrap">
+    <ul class="stats__row">
+      <li class="glass rv"><b data-count="4" data-pad="1">4</b><span>modelos de casa</span></li>
+      <li class="glass rv"><b data-count="360" data-suf="°">360°</b><span>recorridos virtuales</span></li>
+      <li class="glass rv"><b data-count="6">6</b><span>espacios de casa club en maqueta</span></li>
+    </ul>
+    <div class="center rv"><a class="btn btn--amber btn--mag" href="#modelos">Estoy listo para recorrerla <span class="arr" aria-hidden="true">→</span></a></div>
+  </div>
+</section>
+
+<!-- ============ 02 PLANO MAESTRO ============ -->
+<section class="plano" id="plano" aria-labelledby="h-plano">
+  <div class="wrap">
+    <header class="plano__head">
+      <p class="label rv">02 — PLANO MAESTRO</p>
+      <h2 id="h-plano" class="hd" data-split>Un plano que <em>se acerca</em> a lo que importa.</h2>
+      <p class="chip chip--sm rv">PRÓXIMAMENTE · según maqueta</p>
+    </header>
+    <div class="plano__grid">
+      <div class="plano__frame" id="planoFrame">
+        <p class="plano__coord mono">21.0738° N · 101.5894° O</p>
+        <div class="plano__view">
+          <img class="plano__img" id="planoImg" src="assets/img/003-foto.jpg" width="1200" height="1600" loading="lazy" decoding="async" alt="Vista cenital de la maqueta con casa club, alberca, gimnasio, terraza, juegos infantiles y estacionamiento">
+          <div class="plano__ping" id="planoPing" aria-hidden="true"><i></i><i></i><i></i><b></b></div>
+        </div>
+        <span class="reg reg--tl"></span><span class="reg reg--tr"></span><span class="reg reg--bl"></span><span class="reg reg--br"></span>
+      </div>
+      <ol class="plano__steps" id="planoSteps">
+        <li class="pstep" data-x="50" data-y="50" data-s="1"><div class="glass pstep__in"><span class="mono">00/06</span><h3>Visión general</h3><p>Mira el plano completo.</p><span class="chip chip--sm">PRÓXIMAMENTE</span></div></li>
+        <li class="pstep" data-x="67" data-y="48" data-s="2.1"><div class="glass pstep__in"><span class="mono">01/06</span><h3>Terraza y salón</h3><p>Mesas bajo techo para festejar, convivir con vecinos o quedarte a platicar.</p><span class="chip chip--sm">PRÓXIMAMENTE</span></div></li>
+        <li class="pstep" data-x="63" data-y="72" data-s="2.4"><div class="glass pstep__in"><span class="mono">02/06</span><h3>Alberca</h3><p>Un lugar para refrescarte los fines de semana, a unos pasos de casa.</p><span class="chip chip--sm">PRÓXIMAMENTE</span></div></li>
+        <li class="pstep" data-x="70" data-y="29" data-s="2.4"><div class="glass pstep__in"><span class="mono">03/06</span><h3>Gimnasio</h3><p>Espacio para entrenar dentro del fraccionamiento, sin trayectos.</p><span class="chip chip--sm">PRÓXIMAMENTE</span></div></li>
+        <li class="pstep" data-x="20" data-y="63" data-s="2.4"><div class="glass pstep__in"><span class="mono">04/06</span><h3>Juegos infantiles</h3><p>Un área al aire libre para que los niños jueguen a la vista de casa club.</p><span class="chip chip--sm">PRÓXIMAMENTE</span></div></li>
+        <li class="pstep" data-x="27" data-y="49" data-s="2.1"><div class="glass pstep__in"><span class="mono">05/06</span><h3>Plazas y jardines</h3><p>Senderos, árboles y zonas verdes que le dan aire al fraccionamiento.</p><span class="chip chip--sm">PRÓXIMAMENTE</span></div></li>
+        <li class="pstep" data-x="87" data-y="44" data-s="2"><div class="glass pstep__in"><span class="mono">06/06</span><h3>Estacionamiento</h3><p>Lugar para tus visitas cuando hay reunión.</p><span class="chip chip--sm">PRÓXIMAMENTE</span>
+          <a class="btn btn--amber btn--sm plano__cta" data-wa data-wa-msg="Hola Lucy, quiero ver en persona el avance de Tracia Residencial (casa club y áreas verdes)." href="#contacto">Quiero ver el avance en persona</a></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 03 MODELOS ============ -->
+<section class="models" id="modelos" aria-labelledby="h-mod">
+  <div class="rail-wrap" id="railWrap">
+    <div class="rail-stage" id="railStage">
+      <span class="ghost" id="modGhost" aria-hidden="true">MODELOS</span>
+      <div class="wrap models__head">
+        <p class="label label--l rv">03 — MODELOS</p>
+        <h2 id="h-mod" class="hd" data-split>Cuatro casas. <em>Cuatro formas</em> de empezar.</h2>
+      </div>
+      <div class="rail" id="rail" tabindex="0" aria-label="Carrusel de modelos de casa">
+        <article class="mcard" data-i="0">
+          <div class="mcard__in">
+            <div class="mcard__img"><img src="assets/img/modelo-maritsa.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Interior amueblado del modelo Maritsa: cocina, comedor redondo y salida al patio"><span class="badge360 mono">360°</span><button class="play" type="button" data-open-tour="0" aria-label="Abrir recorrido 360° de Maritsa"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></button><i class="sheen"></i></div>
+            <div class="mcard__body">
+              <span class="mcard__num" aria-hidden="true">01</span>
+              <h3>Maritsa</h3>
+              <p>Cocina con barra de madera, comedor circular y puerta de vidrio al patio. Luz natural para convivir todos los días.</p>
+              <div class="mcard__btns"><button class="btn btn--amber btn--sm" type="button" data-open-tour="0">Recorrer Maritsa en 360°</button><a class="btn btn--line btn--sm" data-wa data-wa-msg="Hola Lucy, me interesa el modelo Maritsa de Tracia Residencial." href="#contacto">Me interesa esta casa</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="mcard" data-i="1">
+          <div class="mcard__in">
+            <div class="mcard__img"><img src="assets/img/modelo-stella.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Sala y barra de madera del modelo Stella"><span class="badge360 mono">360°</span><button class="play" type="button" data-open-tour="1" aria-label="Abrir recorrido 360° de Stella"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></button><i class="sheen"></i></div>
+            <div class="mcard__body">
+              <span class="mcard__num" aria-hidden="true">02</span>
+              <h3>Stella</h3>
+              <p>Sala en azul profundo y dorado, barra curva de madera y comedor con vista al jardín. Para quien disfruta recibir.</p>
+              <div class="mcard__btns"><button class="btn btn--amber btn--sm" type="button" data-open-tour="1">Recorrer Stella en 360°</button><a class="btn btn--line btn--sm" data-wa data-wa-msg="Hola Lucy, me interesa el modelo Stella de Tracia Residencial." href="#contacto">Me interesa esta casa</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="mcard" data-i="2">
+          <div class="mcard__in">
+            <div class="mcard__img"><img src="assets/img/modelo-libia.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Cocina, comedor y sala del modelo Libia Opción A"><span class="badge360 mono">360°</span><button class="play" type="button" data-open-tour="2" aria-label="Abrir recorrido 360° de Libia"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></button><i class="sheen"></i></div>
+            <div class="mcard__body">
+              <span class="mcard__num" aria-hidden="true">03</span>
+              <h3>Libia <small>· Opción A</small></h3>
+              <p>Cocina integrada, comedor y sala separados por un biombo de madera, y ventanal al exterior. Fresca y natural.</p>
+              <div class="mcard__btns"><button class="btn btn--amber btn--sm" type="button" data-open-tour="2">Recorrer Libia en 360°</button><a class="btn btn--line btn--sm" data-wa data-wa-msg="Hola Lucy, me interesa el modelo Libia (Opción A) de Tracia Residencial." href="#contacto">Me interesa esta casa</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="mcard" data-i="3">
+          <div class="mcard__in">
+            <div class="mcard__img"><img src="assets/img/modelo-bari.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Sala y comedor del modelo Bari Opción A"><span class="badge360 mono">360°</span><button class="play" type="button" data-open-tour="3" aria-label="Abrir recorrido 360° de Bari"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></button><i class="sheen"></i></div>
+            <div class="mcard__body">
+              <span class="mcard__num" aria-hidden="true">04</span>
+              <h3>Bari <small>· Opción A</small></h3>
+              <p>Recibidor con banca, sala y comedor en un solo espacio luminoso con salida al patio. Serena y cálida.</p>
+              <div class="mcard__btns"><button class="btn btn--amber btn--sm" type="button" data-open-tour="3">Recorrer Bari en 360°</button><a class="btn btn--line btn--sm" data-wa data-wa-msg="Hola Lucy, me interesa el modelo Bari (Opción A) de Tracia Residencial." href="#contacto">Me interesa esta casa</a></div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="wrap rail-foot">
+        <div class="rail-prog" aria-hidden="true"><i id="railBar"></i></div>
+        <span class="mono" id="railCount" aria-hidden="true">01 / 04</span>
+        <p class="note">Los muebles y la decoración de los recorridos son ambientación.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 04 PROCESO ============ -->
+<section class="proc" id="proceso" aria-labelledby="h-proc">
+  <div class="wrap">
+    <header class="proc__head">
+      <p class="label rv">04 — CÓMO TE ACOMPAÑO</p>
+      <h2 id="h-proc" class="hd" data-split>De la primera pregunta a <em>tu primera llave.</em></h2>
+    </header>
+    <div class="proc__grid">
+      <figure class="proc__fig">
+        <div class="proc__frame" aria-hidden="true"></div>
+        <div class="proc__photo mask"><div class="mask__in"><img data-speed="-.06" src="assets/img/005-foto.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="Fachada de la casa club de Tracia Residencial en maqueta, con estacionamiento"></div></div>
+      </figure>
+      <div class="tl__box" id="tl">
+        <span class="tl__line" aria-hidden="true"><i id="tlFill"></i></span>
+        <ol class="tl">
+        <li class="tl__item rv-left"><span class="tl__node" aria-hidden="true"></span><span class="tl__n" aria-hidden="true">01</span><h3>Platicamos.</h3><p>Me cuentas qué buscas, cómo vives y qué quieres que tu patrimonio haga por ti. Una conversación por WhatsApp, sin formularios eternos.</p></li>
+        <li class="tl__item rv-left"><span class="tl__node" aria-hidden="true"></span><span class="tl__n" aria-hidden="true">02</span><h3>Recorres en 360°.</h3><p>Entras a Maritsa, Stella, Libia o Bari desde tu celular y caminas cada espacio a tu ritmo.</p></li>
+        <li class="tl__item rv-left"><span class="tl__node" aria-hidden="true"></span><span class="tl__n" aria-hidden="true">03</span><h3>Conoces Tracia.</h3><p>Vamos al desarrollo, vemos la maqueta y la ubicación para que lo que imaginas se vuelva real.</p></li>
+        <li class="tl__item rv-left"><span class="tl__node" aria-hidden="true"></span><span class="tl__n" aria-hidden="true">04</span><h3>Decides con claridad.</h3><p>Te explico tus opciones y los pasos para formalizar tu compra. Avanzas cuando estés listo, no antes.</p></li>
+        </ol>
+      </div>
+    </div>
+    <div class="center rv"><a class="btn btn--amber btn--mag" data-wa data-wa-msg="Hola Lucy, quiero dar mi primer paso para conocer una casa en Tracia Residencial." href="#contacto">Dar mi primer paso <span class="arr" aria-hidden="true">→</span></a></div>
+  </div>
+</section>
+
+<!-- ============ MAQUETA 3D ============ -->
+<section class="maq" id="maqueta" aria-labelledby="h-maq">
+  <div class="maq__light" aria-hidden="true"></div>
+  <div class="wrap">
+    <header class="maq__head">
+      <p class="label rv">MAQUETA</p>
+      <h2 id="h-maq" class="hd" data-split>Recórrela <em>desde todos los ángulos.</em></h2>
+    </header>
+    <div class="ring" id="ring">
+      <div class="ring__drag" id="ringDrag">
+        <div class="ring__spin">
+          <button class="panel" type="button" style="--r:0deg" data-full="assets/img/005-foto.jpg" data-alt="Fachada de la casa club con letrero CTU"><img src="assets/img/005-foto.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="Fachada de la casa club con letrero CTU"></button>
+          <button class="panel" type="button" style="--r:90deg" data-full="assets/img/007-foto.jpg" data-alt="Vista aérea de la terraza y el área de juegos"><img src="assets/img/007-foto.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="Vista aérea de la terraza y el área de juegos"></button>
+          <button class="panel" type="button" style="--r:180deg" data-full="assets/img/003-foto.jpg" data-alt="Plano cenital de las amenidades"><img class="p3" src="assets/img/003-foto.jpg" width="1200" height="1600" loading="lazy" decoding="async" alt="Plano cenital de las amenidades"></button>
+          <button class="panel" type="button" style="--r:270deg" data-full="assets/img/006-foto.jpg" data-alt="Maqueta al atardecer (ilustración)"><img src="assets/img/006-foto.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="Maqueta al atardecer (ilustración)"></button>
+        </div>
+      </div>
+    </div>
+    <p class="drag-hint mono"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 11V5a1.5 1.5 0 0 1 3 0v5m0 0V4a1.5 1.5 0 0 1 3 0v7m0-3a1.5 1.5 0 0 1 3 0v8a6 6 0 0 1-6 6h-1a6 6 0 0 1-5-3l-3-5a1.5 1.5 0 0 1 2.5-1.5L9 15" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg> Arrastra para girar la maqueta</p>
+    <div class="center rv"><a class="btn btn--amber btn--mag" data-wa data-wa-msg="Hola Lucy, quiero conocer Tracia Residencial en persona. ¿Cuándo podemos ir?" href="#contacto">Quiero conocerla en persona <span class="arr" aria-hidden="true">→</span></a></div>
+  </div>
+</section>
+
+<!-- ============ 05 QUIZ ============ -->
+<section class="quiz" id="ambiente" aria-labelledby="h-quiz">
+  <div class="wrap">
+    <header class="quiz__head">
+      <p class="label label--l rv">05 — TU ESTILO</p>
+      <h2 id="h-quiz" class="hd" data-split>Elige el ambiente que <em>se siente tuyo.</em></h2>
+      <p class="lead rv">No hay respuestas malas. Te digo con cuál de las cuatro casas empezar a mirar.</p>
+    </header>
+    <div class="quiz__grid" id="quizGrid">
+      <button class="qcard rv" type="button" aria-pressed="false" data-m="0" style="--c1:#8A5A33;--c2:#1D1D1D"><span class="mono">A</span><b>Madera cálida y detalles negros</b></button>
+      <button class="qcard rv" type="button" aria-pressed="false" data-m="1" style="--c1:#1C5F8A;--c2:#D4A94A"><span class="mono">B</span><b>Azul profundo, dorado y bar en casa</b></button>
+      <button class="qcard rv" type="button" aria-pressed="false" data-m="2" style="--c1:#D9A441;--c2:#EFE2C8;--ct:#1E2125"><span class="mono">C</span><b>Fibras naturales y luz dorada</b></button>
+      <button class="qcard rv" type="button" aria-pressed="false" data-m="3" style="--c1:#CFC3AE;--c2:#4E7A45;--ct:#1E2125"><span class="mono">D</span><b>Arena, verde y calma luminosa</b></button>
+    </div>
+    <div class="qres" id="qres" aria-live="polite" hidden>
+      <div class="qres__img mask" id="qresMask"><div class="mask__in"><img id="qresImg" src="assets/img/modelo-maritsa.jpg" width="1280" height="720" decoding="async" alt=""></div></div>
+      <div class="qres__txt">
+        <p class="label label--l">TU RESULTADO</p>
+        <h3 id="qresTitle">Tu ambiente pide <em>Maritsa.</em></h3>
+        <p>Empieza por recorrerla y dime qué sientes al entrar.</p>
+        <div class="qres__btns">
+          <a class="btn btn--amber btn--mag" id="qresWa" data-wa data-wa-msg="" href="#contacto">Quiero la casa que va conmigo</a>
+          <button class="btn btn--line" id="qresTour" type="button" data-open-tour="0">Recorrer Maritsa en 360°</button>
+          <button class="btn btn--text" id="qresReset" type="button">Volver a elegir</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 06 UBICACIÓN ============ -->
+<section class="loc" id="ubicacion" aria-labelledby="h-loc">
+  <div class="wrap">
+    <header class="loc__head">
+      <p class="label label--l rv">06 — UBICACIÓN</p>
+      <h2 id="h-loc" class="hd" data-split>Estamos <em>muy cerca</em> de tu rutina.</h2>
+    </header>
+    <div class="loc__card" id="locCard">
+      <div class="loc__map">
+        <div class="radar" aria-hidden="true"><i></i><i></i><i></i></div>
+        <iframe src="https://www.google.com/maps?q=21.07377257,-101.58944841&z=16&output=embed" title="Mapa de CTU Tracia Residencial, León, Guanajuato" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+      <div class="loc__panel rv-left">
+        <p class="chip chip--sm">21.0738° N · 101.5894° O</p>
+        <h3>CTU Tracia Residencial</h3>
+        <address>Valadez S/N, C.P. 37547,<br>León, Guanajuato</address>
+        <p class="loc__ref">Cerca de Vía Imperial y Paraíso.</p>
+        <p class="loc__hrs">Agenda por WhatsApp y te confirmo día y hora.</p>
+        <div class="loc__btns">
+          <a class="btn btn--line-l" href="https://www.google.com/maps/search/?api=1&query=21.07377257,-101.58944841" target="_blank" rel="noopener">Cómo llegar</a>
+          <a class="btn btn--amber" data-wa data-wa-msg="Hola Lucy, quiero agendar mi visita a Tracia Residencial." href="#contacto">Agendar mi visita</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 07 LUCY ============ -->
+<section class="lucy" id="lucy" aria-labelledby="h-lucy">
+  <div class="spot" aria-hidden="true"></div>
+  <div class="wrap lucy__grid">
+    <div class="lucy__card tilt" id="lucyCard">
+      <div class="lucy__border" aria-hidden="true"></div>
+      <div class="lucy__face">
+        <span class="mono lucy__top">LEÓN, GTO.</span>
+        <span class="lucy__mono" aria-hidden="true">LA</span>
+        <svg class="lucy__iso" viewBox="0 0 32 32" width="56" height="56" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#14171A"/><path d="M6 17 16 8l10 9M10 15v9h12v-9" fill="none" stroke="#F2A515" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="mono lucy__bot">ASESORA PATRIMONIAL</span>
+      </div>
+    </div>
+    <div class="lucy__txt">
+      <p class="label rv">07 — QUIEN TE ACOMPAÑA</p>
+      <h2 id="h-lucy" class="hd" data-split>Hola, soy <em>Lucy.</em></h2>
+      <p class="lead rv">Mi trabajo es que tomes una de las decisiones más importantes de tu vida con calma, con información y con alguien de tu lado. Te explico cada paso en palabras simples y avanzamos a tu ritmo.</p>
+      <ul class="vals">
+        <li class="glass rv"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path d="M4 12a8 8 0 1 1 16 0 8 8 0 0 1-16 0zm8-3.5v4M12 15.8v.01" fill="none" stroke="#F2A515" stroke-width="1.6" stroke-linecap="round"/></svg><div><h3>Claridad</h3><p>Sin tecnicismos: entiendes lo que decides.</p></div></li>
+        <li class="glass rv"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="#F2A515" stroke-width="1.6"/><path d="M12 7.5V12l3 2" fill="none" stroke="#F2A515" stroke-width="1.6" stroke-linecap="round"/></svg><div><h3>Tu ritmo</h3><p>Sin presiones ni prisas.</p></div></li>
+        <li class="glass rv"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path d="M5 6h14v9H10l-4 3v-3H5z" fill="none" stroke="#F2A515" stroke-width="1.6" stroke-linejoin="round"/></svg><div><h3>Cercanía</h3><p>Me escribes por WhatsApp y platicamos.</p></div></li>
+      </ul>
+      <div class="lucy__cta rv">
+        <a class="btn btn--amber btn--mag" data-wa data-wa-msg="Hola Lucy, quiero platicar contigo sobre las casas de Tracia Residencial." href="#contacto">Escríbeme, aquí estoy</a>
+        <a class="ulink ulink--l" href="#modelos">Ver los modelos</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 08 PREGUNTAS ============ -->
+<section class="faq" id="preguntas" aria-labelledby="h-faq">
+  <div class="wrap faq__grid">
+    <header class="faq__head">
+      <p class="label label--l rv">08 — PREGUNTAS</p>
+      <h2 id="h-faq" class="hd" data-split>Lo que <em>casi todos</em> preguntan.</h2>
+    </header>
+    <div class="faq__list">
+      <details name="faq" class="rv"><summary><span>¿Puedo conocer las casas sin ir al desarrollo?</span><i aria-hidden="true"></i></summary><div class="ans"><div><p>Sí. Cada modelo tiene su recorrido virtual 360°: lo abres desde tu celular o computadora y caminas la casa a tu ritmo. Cuando quieras verla en persona, agendamos tu visita.</p></div></div></details>
+      <details name="faq" class="rv"><summary><span>¿Dónde está Tracia Residencial?</span><i aria-hidden="true"></i></summary><div class="ans"><div><p>En CTU Tracia Residencial, Valadez S/N, C.P. 37547, León, Guanajuato, cerca de Vía Imperial y Paraíso. En la sección de ubicación tienes el mapa y el botón «Cómo llegar».</p></div></div></details>
+      <details name="faq" class="rv"><summary><span>¿Cuánto cuesta una casa?</span><i aria-hidden="true"></i></summary><div class="ans"><div><p>Cada modelo tiene su propio valor y esquema. Escríbeme por WhatsApp con el modelo que te gustó y te comparto la información actualizada.</p></div></div></details>
+      <details name="faq" class="rv"><summary><span>¿La casa club y las áreas verdes ya están listas?</span><i aria-hidden="true"></i></summary><div class="ans"><div><p>En la maqueta se contemplan casa club con alberca, gimnasio, terraza y área de juegos, además de áreas verdes. Están marcadas como próximas: pregúntame por el avance actual.</p></div></div></details>
+      <details name="faq" class="rv"><summary><span>¿Qué hace una asesora patrimonial?</span><i aria-hidden="true"></i></summary><div class="ans"><div><p>Te ayuda a ver tu casa como una decisión de patrimonio: entender qué buscas, comparar opciones y avanzar con información clara, no con prisa.</p></div></div></details>
+      <details name="faq" class="rv"><summary><span>¿Cómo agendo una cita?</span><i aria-hidden="true"></i></summary><div class="ans"><div><p>Con el formulario o el botón de WhatsApp. Me llega tu mensaje con el modelo que te interesa y te respondo para acordar día y hora.</p></div></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACTO ============ -->
+<section class="contact" id="contacto" aria-labelledby="h-con">
+  <div class="spot spot--amber" aria-hidden="true"></div>
+  <div class="bigmarq" aria-hidden="true"><div class="bigmarq__track"><span>TU CASA · TU PATRIMONIO · TU LUGAR ·&nbsp;</span><span>TU CASA · TU PATRIMONIO · TU LUGAR ·&nbsp;</span></div></div>
+  <div class="wrap contact__grid">
+    <div class="contact__txt">
+      <p class="label rv">09 — CONTACTO</p>
+      <h2 id="h-con" class="hd" data-split>Estoy lista para <em>platicar contigo.</em></h2>
+      <p class="lead rv">Cuéntame qué casa te llamó la atención y cuándo te gustaría conocerla. Te respondo por WhatsApp.</p>
+      <div class="glass side rv">
+        <p class="mono">WHATSAPP</p>
+        <a class="side__tel" data-wa data-wa-msg="Hola Lucy, vi tu página y quiero información de Tracia Residencial." href="#contacto">+52 1 477 121 1951</a>
+        <p class="side__loc">CTU Tracia Residencial · Valadez S/N, León, Gto.</p>
+        <a class="ulink ulink--l" href="https://www.google.com/maps/search/?api=1&query=21.07377257,-101.58944841" target="_blank" rel="noopener">Ver en el mapa →</a>
+      </div>
+    </div>
+    <form class="glass form rv" id="form" novalidate>
+      <div class="field"><input type="text" id="f-nombre" name="nombre" placeholder=" " autocomplete="name" required aria-describedby="e-nombre"><label for="f-nombre">Nombre*</label><small class="err" id="e-nombre" role="alert"></small></div>
+      <div class="field"><input type="tel" id="f-tel" name="tel" placeholder=" " autocomplete="tel" inputmode="tel"><label for="f-tel">Tu teléfono (opcional)</label></div>
+      <div class="field field--sel"><select id="f-modelo" name="modelo"><option value="">Aún no lo sé</option><option>Maritsa</option><option>Stella</option><option>Libia · Opción A</option><option>Bari · Opción A</option></select><label for="f-modelo">Modelo de interés</label></div>
+      <div class="field field--sel"><select id="f-cuando" name="cuando"><option>Esta semana</option><option>La próxima semana</option><option>Primero quiero información</option></select><label for="f-cuando">¿Cuándo te gustaría visitar?</label></div>
+      <div class="field"><textarea id="f-msg" name="mensaje" rows="3" placeholder=" "></textarea><label for="f-msg">Mensaje (opcional)</label></div>
+      <button class="btn btn--amber btn--mag btn--block" type="submit" id="formBtn">Mándame la información por WhatsApp <span class="arr" aria-hidden="true">→</span></button>
+      <p class="form__note">Al enviar, se abre WhatsApp con tu mensaje listo. No guardamos tus datos en esta página.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- ============ PIE ============ -->
+<footer class="foot">
+  <div class="wrap foot__grid">
+    <div>
+      <a class="brand brand--l" href="#inicio" aria-label="Lucy Argüello, ir al inicio">
+        <svg viewBox="0 0 32 32" width="38" height="38" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#2B3035"/><path d="M6 17 16 8l10 9M10 15v9h12v-9" fill="none" stroke="#F2A515" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="brand__t"><b>Lucy Argüello</b><small>ASESORA PATRIMONIAL</small></span>
+      </a>
+      <p class="foot__addr">CTU Tracia Residencial · Valadez S/N, 37547 León, Gto.</p>
+    </div>
+    <nav aria-label="Pie de página" class="foot__nav">
+      <a href="#tracia">Tracia</a><a href="#plano">Plano</a><a href="#modelos">Modelos</a><a href="#proceso">Proceso</a><a href="#ubicacion">Ubicación</a><a href="#lucy">Lucy</a><a href="#preguntas">Preguntas</a>
+    </nav>
+    <div class="foot__links">
+      <a data-wa data-wa-msg="Hola Lucy, vi tu página y quiero información de Tracia Residencial." href="#contacto">WhatsApp: +52 1 477 121 1951</a>
+      <span>traciaresidencialleon.com</span>
+    </div>
+  </div>
+  <div class="wrap foot__legal">
+    <p>Imágenes de maqueta e ilustraciones con fines ilustrativos. Características, amenidades y disponibilidad sujetas a cambio: consulta información actualizada por WhatsApp.</p>
+    <p>© <span id="year">2026</span> Lucy Argüello · Asesora patrimonial</p>
+  </div>
+</footer>
+
+<!-- WhatsApp flotante -->
+<div class="wa-float" id="waFloat">
+  <p class="wa-bubble" id="waBubble" role="status" aria-live="polite">¿Platicamos? Te respondo por aquí</p>
+  <a class="wa-btn" data-wa data-wa-msg="Hola Lucy, vi tu página y quiero información de Tracia Residencial." href="#contacto" aria-label="Escribir a Lucy por WhatsApp">
+    <span class="wa-ring"></span><span class="wa-ring wa-ring--2"></span>
+    <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="#fff" d="M12.04 2a9.9 9.9 0 0 0-8.5 14.9L2 22l5.25-1.38A9.9 9.9 0 1 0 12.04 2Zm5.8 14.1c-.25.7-1.45 1.33-2 1.4-.52.07-1.17.1-1.9-.12a17 17 0 0 1-1.72-.64c-3-1.3-4.95-4.33-5.1-4.53-.15-.2-1.2-1.6-1.2-3.04 0-1.45.76-2.16 1.03-2.46.27-.3.6-.37.8-.37h.57c.18 0 .43-.07.67.52.25.6.85 2.06.93 2.2.07.16.12.33.02.52-.1.2-.15.32-.3.5l-.45.52c-.15.15-.3.31-.13.6.17.3.77 1.27 1.65 2.05 1.13 1 2.1 1.32 2.4 1.47.3.15.47.12.65-.07.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.12.07.72-.18 1.42Z"/></svg>
+  </a>
+</div>
+
+<!-- Modal 360° -->
+<dialog class="dlg dlg--tour" id="tour" aria-labelledby="tourTitle">
+  <div class="dlg__bar">
+    <h2 id="tourTitle">Recorrido 360°</h2>
+    <button type="button" class="dlg__close" data-close>Cerrar</button>
+  </div>
+  <div class="dlg__body">
+    <div class="dlg__loading" id="tourLoading"><img id="tourThumb" src="assets/img/modelo-maritsa.jpg" alt="" aria-hidden="true"><span class="spin" aria-hidden="true"></span></div>
+    <iframe id="tourFrame" title="Recorrido virtual 360° del modelo" allow="fullscreen; xr-spatial-tracking" allowfullscreen></iframe>
+  </div>
+  <div class="dlg__foot">
+    <a class="ulink ulink--l" id="tourOpen" href="https://my.matterport.com/" target="_blank" rel="noopener">Abrir en otra pestaña</a>
+    <a class="btn btn--amber btn--sm" id="tourAsk" data-wa data-wa-msg="" href="#contacto">Preguntar por este modelo</a>
+  </div>
+</dialog>
+
+<!-- Lightbox -->
+<dialog class="dlg dlg--lb" id="lightbox" aria-label="Imagen ampliada de la maqueta">
+  <button type="button" class="dlg__close dlg__close--f" data-close>Cerrar</button>
+  <figure><img id="lbImg" src="" alt=""><figcaption>Imagen de maqueta con fines ilustrativos</figcaption></figure>
+</dialog>
+
+<noscript><style>#loader{display:none}</style></noscript>
+</body>
+</html>
