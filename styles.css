@@ -262,6 +262,7 @@ html.js .sky__media{clip-path:inset(var(--iy,16%) var(--ix,20%) round var(--r,40
 .sky__foot{position:absolute;left:0;right:0;bottom:18px;z-index:3;text-align:center;font-size:.64rem;color:rgba(246,241,231,.75)}
 .tag{position:absolute;display:flex;align-items:center;gap:.6rem;z-index:2}
 .tag b{font-family:var(--mono);font-weight:500;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;background:rgba(20,23,26,.72);backdrop-filter:blur(8px);padding:.4rem .7rem;border-radius:8px;border:1px solid rgba(242,165,21,.5);color:var(--stone);white-space:nowrap}
+.tag b .soon{display:block;margin-top:.15rem;color:var(--amber);font-size:.85em;letter-spacing:.08em}
 .tag i{width:14px;height:14px;border-radius:50%;background:var(--amber);box-shadow:0 0 0 6px rgba(242,165,21,.25);animation:blink 2s ease-in-out infinite;flex:none}
 .tag::before{content:"";position:absolute;left:7px;top:50%;height:1.5px;width:0;background:var(--amber);transform-origin:left;transition:width .8s var(--ease) .2s}
 /* Rótulos anclados a coordenadas de la foto 4:3 (el punto queda en el centro del pin) */
@@ -460,6 +461,8 @@ html.js .tl__node.on{background:var(--amber);box-shadow:0 0 0 6px rgba(242,165,2
 .side .mono{color:var(--amber)}
 .side__tel{font-family:var(--serif);font-size:1.8rem;letter-spacing:-.02em;text-decoration:none}
 .side__tel:hover{color:var(--amber)}
+.side__mail{font-size:1rem;text-decoration:none;color:var(--stone);overflow-wrap:anywhere}
+.side__mail:hover{color:var(--amber)}
 .side__loc{color:var(--muted-d);font-size:.95rem}
 .form{padding:1.4rem;display:grid;gap:1rem}
 .field{position:relative}
