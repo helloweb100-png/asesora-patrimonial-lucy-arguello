@@ -15,6 +15,46 @@
     { nombre: 'Bari', largo: 'Bari · Opción A', id: 'NnaayK2vfeP', img: 'assets/img/modelo-bari.jpg', alt: 'Sala y comedor del modelo Bari Opción A' }
   ];
 
+  /* Modelos nuevos: se ven en galería de fotos (sin recorrido 360°) */
+  const IMG_M = 'assets/img/modelos/';
+  const NUEVOS = [
+    { id: 'edirme', nombre: 'Edirme', img: IMG_M + 'edirme-07-sala-comedor.jpg', fotos: [
+      ['edirme-01-recamara.jpg', 'Recámara con clóset de madera y cama con cabecera gris'],
+      ['edirme-02-cocina-comedor.jpg', 'Cocina con barra y comedor con salida al patio'],
+      ['edirme-03-cocina-comedor-2.jpg', 'Cocina y comedor desde otro ángulo, con vista al patio'],
+      ['edirme-04-patio.jpg', 'Patio con jardín, lavadero y mesa con sillas'],
+      ['edirme-05-bano.jpg', 'Baño con mueble de madera, lavabo de sobreponer y espejo'],
+      ['edirme-06-regadera.jpg', 'Baño con regadera de cristal y muro de acabado tipo mármol'],
+      ['edirme-07-sala-comedor.jpg', 'Sala y comedor con escalera y cocina al fondo'],
+      ['edirme-08-fachada.jpg', 'Fachada de dos plantas con cochera de loseta negra'],
+      ['edirme-09-cocina-sala.jpg', 'Cocina, sala y comedor con ventanal al patio']
+    ] },
+    { id: 'corlu', nombre: 'Corlu', img: IMG_M + 'corlu-06-patio.jpg', fotos: [
+      ['corlu-01-cocina.jpg', 'Cocina con barra de granito y área de lavado al fondo'],
+      ['corlu-02-lavado.jpg', 'Área de lavado interior con lavadora, secadora y gabinetes'],
+      ['corlu-03-fachada.jpg', 'Fachada blanca de dos plantas con jardín y cochera'],
+      ['corlu-04-sala-tv.jpg', 'Sala de TV con área de estudio y tragaluces'],
+      ['corlu-05-closet.jpg', 'Recámara con clóset de madera'],
+      ['corlu-06-patio.jpg', 'Patio con jardín, lavadero y mesa con sillas'],
+      ['corlu-07-bano.jpg', 'Baño con mueble de madera, espejo y lavabo de sobreponer'],
+      ['corlu-08-bano-regadera.jpg', 'Baño con regadera de cristal, espejo redondo y mueble flotante'],
+      ['corlu-09-distribucion.jpg', 'Distribución del modelo Corlu: fachada, planta baja y planta alta']
+    ] },
+    { id: 'burgas', nombre: 'Burgas', img: IMG_M + 'burgas-07-patio-pergola.jpg', fotos: [
+      ['burgas-01-fachada.jpg', 'Fachada de dos plantas con jardín y cochera'],
+      ['burgas-02-cocina.jpg', 'Cocina y comedor con salida al patio'],
+      ['burgas-03-patio.jpg', 'Patio con jardín, lavadero y mesa con sillas'],
+      ['burgas-04-bano.jpg', 'Baño con mueble de madera, espejo y lavabo de sobreponer'],
+      ['burgas-05-closet.jpg', 'Recámara con clóset de madera'],
+      ['burgas-06-regadera.jpg', 'Baño con regadera de cristal'],
+      ['burgas-07-patio-pergola.jpg', 'Patio con área de lavado, pérgola de madera, mesa con sillas y jardín'],
+      ['burgas-08-fachada-2.jpg', 'Fachada de dos plantas con recubrimiento de piedra oscura y cochera de loseta negra']
+    ] }
+  ];
+  // Orden de la tarjeta viva del hero: primero los nuevos, luego los de recorrido 360°
+  const LIVE_LISTA = NUEVOS.map((m) => ({ nombre: m.nombre, img: m.img, gal: m.id }))
+    .concat(MODELOS.map((m, i) => ({ nombre: m.nombre, img: m.img, tour: i })));
+
   const root = document.documentElement;
   const $ = (s, c) => (c || document).querySelector(s);
   const $$ = (s, c) => Array.from((c || document).querySelectorAll(s));
@@ -223,18 +263,22 @@
     let cur = 0, t0 = performance.now(), paused = false, acc = 0, last = t0;
     const DUR = 4500;
     function show(n) {
-      cur = n; const m = MODELOS[n];
+      cur = n; const m = LIVE_LISTA[n];
       img2.src = m.img; box.classList.add('swap');
       nameEl.textContent = m.nombre; idx.textContent = String(n + 1).padStart(2, '0');
-      btn.setAttribute('data-open-tour', n);
-      setTimeout(() => { img.src = m.img; img.alt = 'Interior del modelo ' + m.nombre; box.classList.remove('swap'); }, 850);
+      if (m.gal) {
+        btn.removeAttribute('data-open-tour'); btn.setAttribute('data-open-gal', m.gal); btn.textContent = 'Ver fotos';
+      } else {
+        btn.removeAttribute('data-open-gal'); btn.setAttribute('data-open-tour', m.tour); btn.textContent = 'Ver recorrido';
+      }
+      setTimeout(() => { img.src = m.img; img.alt = (m.gal ? 'Modelo ' : 'Interior del modelo ') + m.nombre; box.classList.remove('swap'); }, 850);
     }
     if (card) { card.addEventListener('pointerenter', () => { paused = true; }); card.addEventListener('pointerleave', () => { paused = false; }); }
     if (reduced) return;
     (function loop(now) {
       const dt = now - last; last = now;
       if (!paused && !document.hidden) acc += dt;
-      if (acc >= DUR) { acc = 0; show((cur + 1) % MODELOS.length); }
+      if (acc >= DUR) { acc = 0; show((cur + 1) % LIVE_LISTA.length); }
       arc.style.strokeDashoffset = String(100 - (acc / DUR) * 100);
       requestAnimationFrame(loop);
     })(t0);
@@ -537,6 +581,7 @@
   /* ---------- Diálogos: recorrido 360° y lightbox ---------- */
   const tour = $('#tour'), tFrame = $('#tourFrame'), tLoad = $('#tourLoading'), tThumb = $('#tourThumb'), tTitle = $('#tourTitle'), tOpen = $('#tourOpen'), tAsk = $('#tourAsk');
   const lb = $('#lightbox'), lbImg = $('#lbImg');
+  const gal = $('#gal'), galImg = $('#galImg'), galThumbs = $('#galThumbs'), galCount = $('#galCount'), galTitle = $('#galTitle'), galAsk = $('#galAsk'), galStage = $('#galStage');
   let lastFocus = null;
   function openTour(n) {
     const m = MODELOS[n]; if (!m || !tour) return;
@@ -562,12 +607,66 @@
     lastFocus = document.activeElement;
     if (typeof lb.showModal === 'function') lb.showModal(); else lb.setAttribute('open', '');
   }
-  [tour, lb].forEach((d) => {
+  [tour, lb, gal].forEach((d) => {
     if (!d) return;
     d.addEventListener('click', (e) => { if (e.target === d) d.close(); });
     $$('[data-close]', d).forEach((b) => b.addEventListener('click', () => d.close()));
   });
   if (lb) lb.addEventListener('close', () => { if (lastFocus && lastFocus.focus) lastFocus.focus(); });
+
+  /* ---------- Galería de fotos de los modelos nuevos ---------- */
+  let galModelo = null, galIdx = 0;
+  function galShow(i) {
+    if (!galModelo || !galImg) return;
+    const n = galModelo.fotos.length;
+    galIdx = (i + n) % n;
+    const f = galModelo.fotos[galIdx];
+    galImg.src = IMG_M + f[0]; galImg.alt = f[1];
+    galCount.textContent = (galIdx + 1) + ' / ' + n;
+    $$('button', galThumbs).forEach((b, k) => {
+      const on = k === galIdx;
+      b.setAttribute('aria-current', String(on));
+      if (on) galThumbs.scrollLeft = b.offsetLeft - (galThumbs.clientWidth - b.offsetWidth) / 2;
+    });
+  }
+  function openGal(id) {
+    const m = NUEVOS.find((x) => x.id === id); if (!m || !gal) return;
+    galModelo = m;
+    lastFocus = document.activeElement;
+    galTitle.textContent = 'Fotos · ' + m.nombre;
+    galThumbs.textContent = '';
+    m.fotos.forEach((f, k) => {
+      const b = document.createElement('button'); b.type = 'button';
+      b.setAttribute('aria-label', 'Ver la foto ' + (k + 1) + ' de ' + m.fotos.length);
+      const im = document.createElement('img'); im.src = IMG_M + f[0]; im.alt = ''; im.loading = 'lazy'; im.decoding = 'async';
+      b.appendChild(im); b.addEventListener('click', () => galShow(k)); galThumbs.appendChild(b);
+    });
+    galAsk.textContent = 'Preguntar por ' + m.nombre;
+    galAsk.setAttribute('data-wa-msg', 'Hola Lucy, vi las fotos del modelo ' + m.nombre + ' y quiero más información.');
+    setWa(galAsk, galAsk.getAttribute('data-wa-msg'));
+    galShow(0);
+    if (typeof gal.showModal === 'function') gal.showModal(); else gal.setAttribute('open', '');
+  }
+  if (gal) {
+    gal.addEventListener('close', () => { if (lastFocus && lastFocus.focus) lastFocus.focus(); });
+    $('#galPrev').addEventListener('click', () => galShow(galIdx - 1));
+    $('#galNext').addEventListener('click', () => galShow(galIdx + 1));
+    document.addEventListener('keydown', (e) => {
+      if (!gal.open) return;
+      if (e.key === 'ArrowLeft') galShow(galIdx - 1); else if (e.key === 'ArrowRight') galShow(galIdx + 1);
+    });
+    let sx = null;
+    galStage.addEventListener('touchstart', (e) => { sx = e.changedTouches[0].clientX; }, { passive: true });
+    galStage.addEventListener('touchend', (e) => {
+      if (sx === null) return;
+      const dx = e.changedTouches[0].clientX - sx; sx = null;
+      if (Math.abs(dx) > 40) galShow(galIdx + (dx < 0 ? 1 : -1));
+    }, { passive: true });
+  }
+  document.addEventListener('click', (e) => {
+    const g = e.target.closest ? e.target.closest('[data-open-gal]') : null;
+    if (g) { e.preventDefault(); openGal(g.getAttribute('data-open-gal')); }
+  });
   document.addEventListener('click', (e) => {
     const t = e.target.closest ? e.target.closest('[data-open-tour]') : null;
     if (t) { e.preventDefault(); openTour(parseInt(t.getAttribute('data-open-tour'), 10) || 0); }
